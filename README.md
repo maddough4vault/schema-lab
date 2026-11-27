@@ -1,2 +1,5 @@
 # schema-lab
-Lightweight Dart utilities and helpers (schema-lab)
+
+Lightweight `Dart` utilities maintained by @maddough4vault.
+
+- Focus: Postgres, migrations, and backups that actually restore.
